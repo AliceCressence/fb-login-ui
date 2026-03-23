@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook – Log in or sign up</title>
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/login.css" />
+</head>
+<body class="login-page">
+
+  <!-- ══ Main two-panel area ══════════════════════════════ -->
+  <main class="login-wrapper">
+
+    <!-- Left: branding & promo -->
+    <section class="login-promo" aria-label="Facebook promotion">
+
+      <!-- Facebook wordmark -->
+      <div class="login-promo__logo">
+        <svg viewBox="0 0 240 54" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Facebook" role="img">
+          <!-- 'f' icon -->
+          <rect width="54" height="54" rx="8" fill="#1877F2"/>
+          <path d="M36 28H28v-4c0-2.21 1.79-2.5 4-2.5h3V16h-5c-5.52 0-9 3.14-9 9v3H15v7h4v15h7V35h5l3-7z"
+                fill="#FFFFFF"/>
+          <!-- Wordmark text -->
+          <text x="64" y="40"
+                font-family="Helvetica Neue, Arial, sans-serif"
+                font-weight="800" font-size="34"
+                fill="#1877F2" letter-spacing="-0.5">facebook</text>
+        </svg>
+      </div>
+
+      <p class="login-promo__tagline">
+        Connect with friends and the world around you on Facebook.
+      </p>
+
+      <!-- Placeholder promo illustration -->
+      <div class="login-promo__image" aria-hidden="true">
+        <svg viewBox="0 0 380 285" fill="none" xmlns="http://www.w3.org/2000/svg" width="380">
+          <!-- Simple illustrated scene -->
+          <rect width="380" height="285" fill="#E7F3FF"/>
+          <!-- People silhouettes -->
+          <ellipse cx="100" cy="180" rx="32" ry="32" fill="#C8DFF8"/>
+          <ellipse cx="100" cy="132" rx="18" ry="18" fill="#A0C4EE"/>
+          <ellipse cx="190" cy="175" rx="32" ry="32" fill="#BDD6F5"/>
+          <ellipse cx="190" cy="127" rx="18" ry="18" fill="#96BDE9"/>
+          <ellipse cx="280" cy="180" rx="32" ry="32" fill="#C8DFF8"/>
+          <ellipse cx="280" cy="132" rx="18" ry="18" fill="#A0C4EE"/>
+          <!-- Connection lines -->
+          <line x1="120" y1="165" x2="170" y2="162" stroke="#1877F2" stroke-width="2" stroke-dasharray="5,4" opacity="0.4"/>
+          <line x1="210" y1="165" x2="260" y2="167" stroke="#1877F2" stroke-width="2" stroke-dasharray="5,4" opacity="0.4"/>
+          <!-- Like icons -->
+          <circle cx="140" cy="148" r="10" fill="#1877F2" opacity="0.7"/>
+          <text x="136" y="153" font-size="11" fill="white">👍</text>
+          <circle cx="230" cy="145" r="10" fill="#1877F2" opacity="0.7"/>
+          <text x="226" y="150" font-size="11" fill="white">❤️</text>
+          <!-- Bottom text -->
+          <text x="190" y="250" text-anchor="middle" font-family="Arial" font-size="13" fill="#65676B">
+            Stay connected, always.
+          </text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Right: login card -->
+    <aside class="login-card" aria-label="Log in to Facebook">
+
+      <form class="login-card__form" novalidate>
+
+        <input
+          type="text"
+          class="form-input"
+          name="identifier"
+          placeholder="Email address or phone number"
+          autocomplete="username"
+          required
+          aria-label="Email address or phone number"
+        />
+
+        <input
+          type="password"
+          class="form-input"
+          name="password"
+          placeholder="Password"
+          autocomplete="current-password"
+          required
+          aria-label="Password"
+        />
+
+        <button type="submit" class="btn btn--primary">Log in</button>
+
+        <a href="#" class="login-card__forgot">Forgotten password?</a>
+
+        <div class="divider">or</div>
+
+        <div class="login-card__create">
+          <a href="signup.html" class="btn btn--green">Create new account</a>
+          <p>It's quick and easy.</p>
+        </div>
+
+      </form>
+    </aside>
+
+  </main>
+
+  <!-- ══ Footer ═══════════════════════════════════════════ -->
+  <footer class="login-footer" aria-label="Site footer">
+    <nav class="login-footer__links" aria-label="Footer links">
+      <a href="#">English (UK)</a>
+      <a href="#">Français (France)</a>
+      <a href="#">Deutsch</a>
+      <a href="#">中文(简体)</a>
+      <a href="#">Español</a>
+      <a href="#">日本語</a>
+      <a href="#">Português (Brasil)</a>
+      <a href="#">More</a>
+    </nav>
+    <hr style="border: none; border-top: 1px solid var(--border-color); margin-bottom: 12px;" />
+    <nav class="login-footer__links" aria-label="Legal links">
+      <a href="#">Sign Up</a>
+      <a href="#">Log in</a>
+      <a href="#">Messenger</a>
+      <a href="#">Facebook Lite</a>
+      <a href="#">Video</a>
+      <a href="#">Places</a>
+      <a href="#">Games</a>
+      <a href="#">Marketplace</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Privacy Centre</a>
+      <a href="#">Groups</a>
+      <a href="#">About</a>
+      <a href="#">Create ad</a>
+      <a href="#">Create Page</a>
+      <a href="#">Developers</a>
+      <a href="#">Careers</a>
+      <a href="#">Cookies</a>
+      <a href="#">Terms</a>
+      <a href="#">Help</a>
+    </nav>
+    <div class="login-footer__meta">
+      <span>Meta &copy; 2025</span>
+    </div>
+  </footer>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>

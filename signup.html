@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook – Create a new account</title>
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/signup.css" />
+</head>
+<body class="signup-page">
+
+  <!-- ══ Header bar (back arrow + Meta logo) ══════════════ -->
+  <header class="signup-header">
+
+    <a href="login.html" class="back-btn" aria-label="Back to login">
+      <!-- Left arrow -->
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+           aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+      Back
+    </a>
+
+    <!-- Meta wordmark -->
+    <div class="signup-header__meta" aria-label="Meta">
+      <svg viewBox="0 0 120 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Meta">
+        <text x="0" y="24" font-family="Helvetica Neue, Arial, sans-serif"
+              font-weight="700" font-size="24" fill="#1C1E21" letter-spacing="-0.5">meta</text>
+      </svg>
+    </div>
+
+  </header>
+
+  <!-- ══ Registration card ════════════════════════════════ -->
+  <main class="signup-card" aria-label="Create a new Facebook account">
+
+    <h1 class="signup-card__title">Create a new account</h1>
+    <p class="signup-card__sub">It's quick and easy.</p>
+
+    <form class="signup-form" novalidate>
+
+      <!-- Row 1: Name -->
+      <div class="form-row--2col">
+        <div class="field-wrap">
+          <input
+            type="text"
+            id="first-name"
+            name="first_name"
+            class="form-input"
+            placeholder="First name"
+            autocomplete="given-name"
+            required
+            aria-label="First name"
+          />
+        </div>
+        <div class="field-wrap">
+          <input
+            type="text"
+            id="last-name"
+            name="last_name"
+            class="form-input"
+            placeholder="Last name"
+            autocomplete="family-name"
+            required
+            aria-label="Last name"
+          />
+        </div>
+      </div>
+
+      <!-- Row 2: Mobile or email -->
+      <div class="field-wrap">
+        <input
+          type="text"
+          id="contact"
+          name="contact"
+          class="form-input"
+          placeholder="Mobile number or email address"
+          autocomplete="email"
+          required
+          aria-label="Mobile number or email address"
+        />
+      </div>
+
+      <!-- Row 3: Password -->
+      <div class="field-wrap">
+        <input
+          type="password"
+          id="new-password"
+          name="new_password"
+          class="form-input"
+          placeholder="New password"
+          autocomplete="new-password"
+          required
+          aria-label="New password"
+          minlength="8"
+        />
+      </div>
+
+      <!-- Row 4: Date of birth -->
+      <p class="section-label">Date of birth</p>
+      <div class="form-row--3col">
+
+        <div class="field-wrap select-wrap">
+          <select id="birth-month" name="birth_month" required aria-label="Month">
+            <option value="" disabled selected>Month</option>
+            <option value="1">January</option>
+            <option value="2">February</option>
+            <option value="3">March</option>
+            <option value="4">April</option>
+            <option value="5">May</option>
+            <option value="6">June</option>
+            <option value="7">July</option>
+            <option value="8">August</option>
+            <option value="9">September</option>
+            <option value="10">October</option>
+            <option value="11">November</option>
+            <option value="12">December</option>
+          </select>
+        </div>
+
+        <div class="field-wrap select-wrap">
+          <select id="birth-day" name="birth_day" required aria-label="Day">
+            <!-- Populated by app.js -->
+          </select>
+        </div>
+
+        <div class="field-wrap select-wrap">
+          <select id="birth-year" name="birth_year" required aria-label="Year">
+            <!-- Populated by app.js -->
+          </select>
+        </div>
+
+      </div>
+
+      <!-- Row 5: Gender -->
+      <p class="section-label">Gender</p>
+      <div class="gender-options" role="group" aria-labelledby="gender-label">
+        <label class="gender-label">
+          Female
+          <input type="radio" name="gender" value="female" required />
+        </label>
+        <label class="gender-label">
+          Male
+          <input type="radio" name="gender" value="male" />
+        </label>
+        <label class="gender-label">
+          Custom
+          <input type="radio" name="gender" value="custom" />
+        </label>
+      </div>
+      <p class="gender-hint">
+        You can change who sees your gender on your profile.
+      </p>
+
+      <!-- Legal copy -->
+      <p class="signup-legal">
+        By clicking <strong>Sign Up</strong>, you agree to our
+        <a href="#">Terms</a>, <a href="#">Privacy Policy</a> and
+        <a href="#">Cookies Policy</a>. You may receive SMS notifications
+        from us and can opt out at any time.
+      </p>
+
+      <!-- Submit -->
+      <button type="submit" class="btn btn--green">Sign Up</button>
+
+    </form>
+
+  </main>
+
+  <!-- Already have an account? -->
+  <p class="signup-login-link">
+    Already have an account? <a href="login.html">Log in</a>
+  </p>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>

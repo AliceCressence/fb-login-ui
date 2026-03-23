@@ -1,0 +1,291 @@
+/* ============================================================
+   signup.css — Styles for signup.html (registration page)
+   ============================================================ */
+
+/* ── Page layout ────────────────────────────────────────── */
+body.signup-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  padding: 28px 16px 48px;
+}
+
+/* ── Back + Meta header bar ─────────────────────────────── */
+.signup-header {
+  width: 100%;
+  max-width: 432px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.back-btn:hover {
+  background-color: var(--bg-page);
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.back-btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.signup-header__meta svg {
+  width: 56px;
+  opacity: 0.5;
+}
+
+/* ── Registration card ──────────────────────────────────── */
+.signup-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 20px 16px 28px;
+  width: 100%;
+  max-width: 432px;
+}
+
+/* ── Card heading ───────────────────────────────────────── */
+.signup-card__title {
+  font-family: var(--font-brand);
+  font-size: 1.625rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.signup-card__sub {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+/* ── Form ───────────────────────────────────────────────── */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Two-column row (first/last name) */
+.form-row--2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Three-column row (birthday dropdowns) */
+.form-row--3col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+/* ── Field wrapper (label + input/select) ───────────────── */
+.field-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+}
+
+.field-wrap label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  padding: 0 2px;
+  margin-bottom: 3px;
+}
+
+/* ── Inputs ─────────────────────────────────────────────── */
+.form-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.9375rem;
+  color: var(--text-dark);
+  background: var(--input-bg);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.form-input::placeholder {
+  color: #BCC0C4;
+}
+
+.form-input:focus {
+  border-color: var(--blue-primary);
+  box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.18);
+}
+
+/* ── Custom select ──────────────────────────────────────── */
+.select-wrap {
+  position: relative;
+}
+
+.select-wrap select {
+  width: 100%;
+  padding: 11px 36px 11px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.9375rem;
+  color: var(--text-dark);
+  background: var(--white);
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.select-wrap select:focus {
+  border-color: var(--blue-primary);
+  box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.18);
+  outline: none;
+}
+
+.select-wrap::after {
+  content: '';
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid var(--text-muted);
+  pointer-events: none;
+}
+
+/* ── Birthday section label ─────────────────────────────── */
+.section-label {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  margin-bottom: -2px;
+}
+
+/* ── Gender section ─────────────────────────────────────── */
+.gender-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* ── Radio gender options ────────────────────────────────── */
+.gender-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.gender-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.9375rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  transition: border-color var(--transition);
+  user-select: none;
+}
+
+.gender-label:hover {
+  border-color: var(--blue-primary);
+}
+
+.gender-label input[type="radio"] {
+  accent-color: var(--blue-primary);
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* ── Legal copy ─────────────────────────────────────────── */
+.signup-legal {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-top: 4px;
+}
+
+.signup-legal a {
+  color: var(--text-link);
+}
+
+/* ── Submit button ──────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  padding: 13px 24px;
+  width: 100%;
+  transition: background-color var(--transition), transform 0.1s ease;
+  box-shadow: var(--shadow-btn);
+  cursor: pointer;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn--green {
+  background-color: var(--green-cta);
+  color: var(--white);
+  font-size: 1.0625rem;
+  border: none;
+}
+
+.btn--green:hover {
+  background-color: var(--green-hover);
+}
+
+/* ── Already have an account ─────────────────────────────── */
+.signup-login-link {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 16px;
+}
+
+.signup-login-link a {
+  color: var(--text-link);
+  font-weight: 600;
+}
+
+/* ── Responsive ─────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .form-row--3col {
+    grid-template-columns: 1fr;
+  }
+
+  .gender-options {
+    grid-template-columns: 1fr;
+  }
+}
